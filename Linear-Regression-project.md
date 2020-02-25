@@ -10,8 +10,8 @@ Data set contains hourly Interstate 94 Westbound traffic volume for MN DoT ATR s
 ![](https://github.com/louislau66/Traffic_Volumn_Prediction_Python/blob/master/image/Picture3.png)
 
 # 4 Preprocessing
-
 Replace temp=0 with mean of temperature
+
 ![](https://github.com/louislau66/Traffic_Volumn_Prediction_Python/blob/master/image/Picture4.png)
 ![](https://github.com/louislau66/Traffic_Volumn_Prediction_Python/blob/master/image/Picture5.png)
 
