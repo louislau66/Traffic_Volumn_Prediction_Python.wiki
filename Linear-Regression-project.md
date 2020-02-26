@@ -1,5 +1,5 @@
 # 1 Introduction
-Data set contains hourly Interstate 94 Westbound traffic volume for MN DoT ATR station 301, roughly midway between Minneapolis and St Paul, MN. Hourly weather features and holidays included for impacts on traffic volume. We are trying to observe what factors affect the traffic volume.  Then we will build a linear regression model to predict the traffic volume then evaluate the accuracy of the prediction. 
+Data set contains hourly Interstate 94 Westbound traffic volume for MN DoT ATR station 301, roughly midway between Minneapolis and St Paul, MN. Hourly weather features and holidays included for impact on traffic volume. We are trying to observe what factors affect the traffic volume.  Then we will build a linear regression model to predict the traffic volume then evaluate the accuracy of the prediction. 
 
 # 2 Attribute Information
 ![](https://github.com/louislau66/Traffic_Volumn_Prediction_Python/blob/master/image/Picture0.png)
@@ -29,7 +29,7 @@ From correlation table we observe two columns (temp & clouds_all) have week corr
 
 # 8 Data_time column impact 
 * Initial Linear Regression without Date_time column achieved very low R2 score (0.05025), which indicates other columns contribute very little to the prediction accuracy. 
-* Day of week, Time and Month information have been retrieved from Date_time column to build new model.
+* Day of Week, Time and Month information has been retrieved from Date_time column to build a new model.
 ![](https://github.com/louislau66/Traffic_Volumn_Prediction_Python/blob/master/image/Picture10.png)
 
 # 9 OLS Regression Results
@@ -49,8 +49,8 @@ R2 value is ok. But the model contains too many variables. We will go ahead to e
 ![](https://github.com/louislau66/Traffic_Volumn_Prediction_Python/blob/master/image/Picture15.png)
 
 # 12 Variables in the Linear Regression model
-* Holiday, Rain_1h, Snow_1h columns in the original dataset have been eliminated because they had little or no impact to the traffic volume prediction.
-* Prediction model takes weather, day of week, time and month as input to make prediction.
+* Holiday, Rain_1h, Snow_1h columns in the original dataset have been eliminated because they had little or no impact on the traffic volume prediction.
+* Prediction model takes weather, day of week, time and month as input to make the prediction.
 
 ![](https://github.com/louislau66/Traffic_Volumn_Prediction_Python/blob/master/image/Picture16.png)
 
